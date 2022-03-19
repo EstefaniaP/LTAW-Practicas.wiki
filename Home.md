@@ -22,9 +22,9 @@ TODO: PORTADA
 
 |            |             Mac Pro                   |
 |-------------------|---------------------------------------|
-|** Procesador**        | 3,1 GHz Intel Core i5 de doble núcleo |
+| **Procesador**        | 3,1 GHz Intel Core i5 de doble núcleo |
 | **Memoria**    |     8 GB 2133 MHz LPDDR3      |
-| **Gráficos **  |  Intel Iris Plus Graphics 650 1536 MB|
+| **Gráficos**  |  Intel Iris Plus Graphics 650 1536 MB|
 | **Sistema Operativo** |  MacOS|
 
 ## Enlaces de interés
