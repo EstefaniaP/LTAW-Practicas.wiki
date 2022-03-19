@@ -13,6 +13,7 @@
 * **Nombre:** Estefania Portillo Castro
 * **Teléfono:** 01123581321
 * **Email:** estefania@legolandia.com
+* [Linkdln](https://www.linkedin.com/in/estefan%C3%ADaportillocastro/) 
 
 ### Formación Académica
 * Ingeniería de Sistemas Audiovisuales y Multimedia
