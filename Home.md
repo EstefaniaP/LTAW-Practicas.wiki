@@ -4,14 +4,23 @@ TODO: PORTADA
 
 * [Curriculum Vitae](#Curriculum-Vitae)
 * [Descripción equipo de trabajo](#Descripción-equipo-de-trabajo)
-* [Enlaces de interés](#Enlaces de interés)
+* [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
-* [Licencia](Licencia)
+* [Licencia](#Licencia)
 
 ## Curriculum Vitae
+### Datos Personales
+*** Nombre:** Estefania Portillo Castro
+*** Teléfono:** 987654321
+*** Email:** estefania@legolandia.com
+###  
+
 ## Descripción equipo de trabajo
+
 ## Enlaces de interés
+
 ## Autor
+
 ## Licencia
 
 ### ESPECIFICACIONES
