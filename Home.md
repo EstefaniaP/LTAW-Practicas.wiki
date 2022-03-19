@@ -30,5 +30,7 @@ TODO: PORTADA
 ## Enlaces de interés
 
 ## Autor
+* [Estefania Portillo Castro](https://github.com/EstefaniaP)
 
 ## Licencia
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
