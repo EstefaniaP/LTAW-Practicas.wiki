@@ -1,4 +1,4 @@
-![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/Retro-Lego-computadora.jpeg?raw=true)
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/LegoComputer.jpg?raw=true)
 
 # INDICE
 
