@@ -1,4 +1,13 @@
-Welcome to the LTAW-Practicas wiki!
+TODO: PORTADA
+
+# INDICE
+
+* [Curriculum Vitae](#Curriculum-Vitae)
+* Descripción equipo de trabajo
+* Enlaces de interés
+* Licencia
+
+## Curriculum Vitae
 
 ### ESPECIFICACIONES
 
