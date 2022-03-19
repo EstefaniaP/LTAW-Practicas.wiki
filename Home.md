@@ -19,11 +19,13 @@ TODO: PORTADA
 * Piloto de RPA´s
 
 ## Descripción equipo de trabajo
-|          |  node.js  | Django | Flask | Electron |
-|----------|-----------|--------|-------|----------|
-| Lenguaje | Js        | Python | Python| js       |
-| URL      | [link](https://nodejs.org/es/) | [link](https://www.djangoproject.com/)  | [Link](https://flask.palletsprojects.com/en/1.1.x/) | [Link](https://www.electronjs.org/) |
-| Versión  |  14.15.5  | 3.1.6  | 1.1.2 | 11.2.3 | 
+
+|            |             Mac Pro                   |
+|-------------------|---------------------------------------|
+|** Procesador**        | 3,1 GHz Intel Core i5 de doble núcleo |
+| **Memoria**    |     8 GB 2133 MHz LPDDR3      |
+| **Gráficos **  |  Intel Iris Plus Graphics 650 1536 MB|
+| **Sistema Operativo** |  MacOS|
 
 ## Enlaces de interés
 
