@@ -3,7 +3,7 @@ TODO: PORTADA
 # INDICE
 
 * [Curriculum Vitae](#Curriculum-Vitae)
-* [Descripción equipo de trabajo](#Descripción-equipo-de-trabajo)
+* [Descripción Técnica Del Equipo](#Descripción-Técnica-Del-equipo)
 * [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
 * [Licencia](#Licencia)
@@ -18,7 +18,7 @@ TODO: PORTADA
 * Ingeniería de Sistemas Audiovisuales y Multimedia
 * Piloto de RPA´s
 
-## Descripción equipo de trabajo
+## Descripción Técnica Del Equipo
 
 |            |             Mac Pro                   |
 |-------------------|---------------------------------------|
