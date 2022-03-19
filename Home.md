@@ -1,4 +1,4 @@
-TODO: PORTADA
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/Retro-Lego-computadora.jpeg?raw=true)
 
 # INDICE
 
@@ -38,4 +38,5 @@ TODO: PORTADA
 
 ## Licencia
 ![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true) 
-_Esta licencia te permite descargar todas mis prácticas y compartidas, siempre que se reconozca mi autoria_
+
+_Esta licencia te permite descargar todas mis prácticas y compartirlas, siempre que reconozcas mi autoria._
