@@ -11,7 +11,7 @@ TODO: PORTADA
 ## Curriculum Vitae
 ### Datos Personales
 * **Nombre:** Estefania Portillo Castro
-* **Teléfono:** 987654321
+* **Teléfono:** 01123581321
 * **Email:** estefania@legolandia.com
 
 ### Formación Académica
