@@ -37,5 +37,5 @@ TODO: PORTADA
 * [Estefania Portillo Castro](https://github.com/EstefaniaP)
 
 ## Licencia
-![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true)
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true) 
 _Esta licencia te permite descargar todas mis prácticas y compartidas, siempre que se reconozca mi autoria_
