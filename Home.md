@@ -3,11 +3,16 @@ TODO: PORTADA
 # INDICE
 
 * [Curriculum Vitae](#Curriculum-Vitae)
-* Descripción equipo de trabajo
-* Enlaces de interés
-* Licencia
+* [Descripción equipo de trabajo](#Descripción-equipo-de-trabajo)
+* [Enlaces de interés](#Enlaces de interés)
+* [Autor](#Autor)
+* [Licencia](Licencia)
 
 ## Curriculum Vitae
+## Descripción equipo de trabajo
+## Enlaces de interés
+## Autor
+## Licencia
 
 ### ESPECIFICACIONES
 
