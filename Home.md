@@ -1,6 +1,6 @@
 Welcome to the LTAW-Practicas wiki!
 
-**### ESPECIFICACIONES:**
+**###ESPECIFICACIONES:**
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
