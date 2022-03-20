@@ -1,1 +1,1 @@
-![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/Captura%20de%20Pantalla%202022-03-19%20a%20las%2020.29.40.png)
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/keyboard-1.jpg?raw=true)
