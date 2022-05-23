@@ -5,7 +5,7 @@
 
 * [Documentación Técnica](#Documentación-Técnica)
   * [Front End](#Front-End)
-  * [Back End](#Back End)
+  * [Back End](#Back-End)
 * Manual de Usuario (#Manual-de-Usuario)
 * [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
@@ -16,7 +16,6 @@
 En diseño de software el front end es la parte del software que interactúa con los usuarios.
 
 En nuestro caso, esta compuesta por varios documentos de HTML y hojas de estilo CSS. Concretamente:
-
 * La página principal, llamada tienda.html y cuenta su propia hoja de estilo llamada tienda.css.
 * En tienda.html, podemos ver que:
   * En la cabecera Head:
@@ -28,8 +27,8 @@ En nuestro caso, esta compuesta por varios documentos de HTML y hojas de estilo 
 
 * En el cuerpo Body tenemos:
   * Imagen del logo
-  * Barra para ir al inicio, descubrir, y ayuda.
-  * 3 temáticas LEGO (Architecture, Creator, y Harry Potter), cada imagen vinculada a un documento HTML (architecture.html, creator-html y harrypotter.html) personalizado compartiendo la misma hoja de estilo CSS. Cada temática LEGO cuenta con 4 productos cada uno.
+  * Barra para ir al inicio, descubrir y ayuda.
+  * 3 temáticas LEGO (Architecture, Creator y Harry Potter), cada imagen vinculada a un documento HTML (architecture.html, creator-html y harrypotter.html) personalizado compartiendo la misma hoja de estilo CSS. Cada temática LEGO cuenta con 4 productos cada uno.
   * Enlaces a las distintas redes sociales de LEGO (Twitter, Facebook e Instragram)
 
 ### Back End
@@ -37,7 +36,6 @@ En nuestro caso, esta compuesta por varios documentos de HTML y hojas de estilo 
 Este proyecto, esta compuesto por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js.
 
 En este archivo nos encontraremos lo siguiente:
-
 * Importación de los módulos a utilizar, http, fs y url.
 * El puerto de escucha del servidor es el puerto 9090.
 * Creación del servidor utilizando el módulo http, con el método createServer con una función de retrollamada, siendo req la solicitud y res la respuesta:
