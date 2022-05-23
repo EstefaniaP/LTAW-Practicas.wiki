@@ -1,1 +1,1 @@
-![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/keyboard-3.jpg?raw=true)
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P3/wiki/keyboard-3.jpg?raw=true)
