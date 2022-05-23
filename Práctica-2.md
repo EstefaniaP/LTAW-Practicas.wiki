@@ -1,0 +1,1 @@
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P2/wiki/keyboard-2.jpg?raw=true)
