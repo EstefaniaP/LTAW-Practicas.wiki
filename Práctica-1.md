@@ -1,6 +1,5 @@
 ![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/keyboard-1.jpg?raw=true)
 
-
 # INDICE
 
 * [Documentación Técnica](#Documentación-Técnica)
