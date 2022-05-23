@@ -6,7 +6,7 @@
 * [Documentación Técnica](#Documentación-Técnica)
   * [Front End](#Front-End)
   * [Back End](#Back-End)
-* Manual de Usuario (#Manual-de-Usuario)
+* [Manual de Usuario](#Manual-de-Usuario)
 * [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
 * [Licencia](#Licencia)
