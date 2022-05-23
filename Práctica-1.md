@@ -53,8 +53,9 @@ En este archivo nos encontraremos lo siguiente:
    node tienda.js
 Tras esto, se iniciará el servidor de la tienda LEGOLAND.
 
-2. Abrir un navegador (preferiblemente Firefox) e introduce la dirección IP de localhost (127.0.0.1) seguido del puerto donde escucha el servidor (9090), de la siguiente manera como URL:
-   127.0.0.1:9000
+2. Abrir un navegador (preferiblemente Firefox) e introduce como URL una de las siguientes dos opciones:
+ * 127.0.0.1:9090
+ * localhost:9090
 
 3. En la tienda se puede acceder a comprar los diferentes productos de 3 temáticas de LEGO:
 
