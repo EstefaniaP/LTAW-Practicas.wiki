@@ -4,8 +4,8 @@
 # INDICE
 
 * [Documentación Técnica](#Documentación-Técnica)
-** [Servidor](#Servidor)
-** [Navegador](#Navegador)
+* ** [Servidor](#Servidor)
+* ** [Navegador](#Navegador)
 * [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
 * [Licencia](#Licencia)
