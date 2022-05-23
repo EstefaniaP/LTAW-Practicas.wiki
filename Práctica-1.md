@@ -4,22 +4,69 @@
 # INDICE
 
 * [Documentación Técnica](#Documentación-Técnica)
-  * [Servidor](#Servidor)
-  * [Navegador](#Navegador)
+  * [Front End](#Front-End)
+  * [Back End](#Back End)
+* Manual de Usuario (#Manual-de-Usuario)
 * [Enlaces de interés](#Enlaces-de-interés)
 * [Autor](#Autor)
 * [Licencia](#Licencia)
 
 ## Documentación Técnica
-### Servidor
-* **Nombre:** Estefania Portillo Castro
-* **Teléfono:** 01123581321
-* **Email:** estefania@legolandia.com
-* [Linkdln](https://www.linkedin.com/in/estefan%C3%ADaportillocastro/) 
+### Front End
+En diseño de software el front end es la parte del software que interactúa con los usuarios.
 
-### Navegador
-* Ingeniería de Sistemas Audiovisuales y Multimedia
-* Piloto de RPA´s
+En nuestro caso, esta compuesta por varios documentos de HTML y hojas de estilo CSS. Concretamente:
+
+* La página principal, llamada tienda.html y cuenta su propia hoja de estilo llamada tienda.css.
+* En tienda.html, podemos ver que:
+  * En la cabecera Head:
+    * El formato de texto, en este caso UTF-8.
+    * El título de la página.
+    * La compatibilidad con diferentes dispositivos.
+    * El link con su hoja de estilo CSS.
+    * Icono de favicon.
+
+* En el cuerpo Body tenemos:
+  * Imagen del logo
+  * Barra para ir al inicio, descubrir, y ayuda.
+  * 3 temáticas LEGO (Architecture, Creator, y Harry Potter), cada imagen vinculada a un documento HTML (architecture.html, creator-html y harrypotter.html) personalizado compartiendo la misma hoja de estilo CSS. Cada temática LEGO cuenta con 4 productos cada uno.
+  * Enlaces a las distintas redes sociales de LEGO (Twitter, Facebook e Instragram)
+
+### Back End
+
+Este proyecto, esta compuesto por un único archivo de JavaScript llamado tienda.js , que lo ejecutaremos con node.js.
+
+En este archivo nos encontraremos lo siguiente:
+
+* Importación de los módulos a utilizar, http, fs y url.
+* El puerto de escucha del servidor es el puerto 9090.
+* Creación del servidor utilizando el módulo http, con el método createServer con una función de retrollamada, siendo req la solicitud y res la respuesta:
+  * const server = http.createServer(function(req, res){}
+* Dentro de la función de retrollamada, extraemos el recurso solicitado de la petición (req) con el método url, parseándolo y creando un objeto de url.
+* Se crea una variable que será el fichero a devolver, y comprueba si la ruta del recurso solicitado es el elemento raíz.
+* Del fichero a devolver, extraemos su extensión, par comprobar que tipo de dato es, y asignarle un tipo de mime.
+* Haciendo uso del modulo fs y de su método readFyle con la función de retrollamada, se controla de si la página se ha encontrado, mostrando un mensaje de 200 OK. En caso contrario, mostrará el mensaje de 404 NOT FOUND usando res.writeHead().
+* Devuelve el tipo de recurso solicitado en función de su mime, en el campo Content-Type de la cabecera, escribiendo los datos con res.write() y terminando con res.end()
+* Activa el servidor, escuchando en el puerto definido
+  * server.listen(PUERTO);
+
+## Manual de Usuario
+1. Abrir un terminal e introducir el comando:
+   node tienda.js
+Tras esto, se iniciará el servidor de la tienda LEGOLAND.
+
+2. Abrir un navegador (preferiblemente Firefox) e introduce la dirección IP de localhost (127.0.0.1) seguido del puerto donde escucha el servidor (9090), de la siguiente manera como URL:
+   127.0.0.1:9000
+
+3. En la tienda se puede acceder a comprar los diferentes productos de 3 temáticas de LEGO:
+
+  * Architecture
+  * Creator
+  * Creator
+
+4. Haciendo click en cada temática se encuentran los distintos productos con sus precios. Se podrá volver a la página de inicio pulsando sobre el botón Inicio.
+
+5. En cada producto se encuentra un carrito para añadir a la cesta pero aparecerá un 404 Not Found ya que el recurso no se encuentra disponible.
 
 ## Enlaces de interés
 * [Universidad Rey Juan Carlos](https://www.urjc.es)
