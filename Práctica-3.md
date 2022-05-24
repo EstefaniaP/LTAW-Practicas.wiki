@@ -35,10 +35,10 @@ Está formado por los archivos chat.html y chat.css, este último define el esti
 
 #### Servidor
 * Dentro del servidor importamos las siguientes dependencias:
-  * http
-  * express
-  * colors
-  * socket.io
+    * http
+    * express
+    * colors
+    * socket.io
 * El puerto de escucha del servidor es el puerto 9090.
 * Declaración de variables de mensajes de respuesta del servidor y contador de usuarios. 
 * Se crea el servidor websockets y se definen los puertos de entrada a la aplicación web.
@@ -56,7 +56,6 @@ Está formado por los archivos chat.html y chat.css, este último define el esti
 #### Cliente
  * Se obtienen los elementos de la interfaz.
  * Se declara la variable user. Esta es el nombre del usuario que se introduce en el cuadro. Por defecto, si no se introduce ningún nombre  de usuario, el valor será 'Desconocido'.
-
  * Se crea el websocket, se recibe el mensaje, lo muestra por pantalla y ejecuta el audio introducido a la llegada de mensajes. 
  * Al pulsa intro, se envía mensaje al servidor y el mensaje actual se borra del display para seguir mandando mensajes.
 
@@ -68,17 +67,17 @@ Las mejoras añadidas a la práctica son:
 
 ## Manual de Usuario
 1. Abrir un terminal e instalar los siguientes paquetes:
-  * npm i websocket
-  * npm i express
-  * npm i socket.io
-  * npm i colors
+    * npm i websocket
+    * npm i express
+    * npm i socket.io
+    * npm i colors
 
 2. Para iniciar el servidor se ejecuta el siguiente comando:
    node chat-server.js 
 
 3. Abrir un navegador (preferiblemente Firefox) e introduce como URL una de las siguientes dos opciones:
-  * 127.0.0.1:9090
-  * localhost:9090
+    * 127.0.0.1:9090
+    * localhost:9090
 
 4. Para acceder al Chat, hacer click en "Unirse al Chat".
 
@@ -87,9 +86,9 @@ Las mejoras añadidas a la práctica son:
 6. Para añadir nuevos usuarios, se debe abrir el navegador de nuevo y se accederá como hasta ahora. 
 
 7. El chat notifica:
-  * Nuevas conexiones de usuarios.
-  * Cuando un usuario esté escribiendo. 
-  * Cuando un usuario abandone el chat
+    * Nuevas conexiones de usuarios.
+    * Cuando un usuario esté escribiendo. 
+    * Cuando un usuario abandone el chat
 
 ## Enlaces de interés
 * [Universidad Rey Juan Carlos](https://www.urjc.es)
