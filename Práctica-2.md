@@ -52,7 +52,7 @@ En este archivo nos encontraremos lo siguiente:
    node tienda.js
 Tras esto, se iniciará el servidor de la tienda LEGOLAND.
 
-2. Abrir un navegador e introduce como URL una de las siguientes dos opciones:
+2. Abrir un navegador (preferiblemente Safari) e introduce como URL una de las siguientes dos opciones:
  * 127.0.0.1:9090
  * localhost:9090
 
