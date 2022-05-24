@@ -89,3 +89,17 @@ En este proceso también se encuentra el fichero índex.html
     * Nuevas conexiones de usuarios.
     * Cuando un usuario esté escribiendo. 
     * Cuando un usuario abandone el chat
+
+## Enlaces de interés
+* [Universidad Rey Juan Carlos](https://www.urjc.es)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones](https://www.urjc.es/etsit)
+* Profesor de la asignatura: [Obijuan](https://github.com/Obijuan)
+* Equipo: [Apple](https://www.apple.com)
+
+## Autor
+* [Estefania Portillo Castro](https://github.com/EstefaniaP)
+
+## Licencia
+![](https://github.com/EstefaniaP/LTAW-Practicas/blob/main/P0/attribution-share-alike-creative-commons-license.png?raw=true) 
+
+_Esta licencia te permite descargar todas mis prácticas y compartirlas, siempre que reconozcas mi autoria._
